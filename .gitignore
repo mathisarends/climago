@@ -1,0 +1,8 @@
+/climago
+/climago.exe
+*.exe
+*.exe~
+.env
+coverage.out
+/dist
+/.tmp
